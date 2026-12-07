@@ -1,0 +1,17 @@
+.page {
+  max-width: 700px;
+  margin: 80px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.page h1 {
+  font-family: 'Rubik', sans-serif;
+  margin-bottom: 20px;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 30px;
+  color: #6366f1;
+}
